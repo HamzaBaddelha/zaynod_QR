@@ -1,0 +1,158 @@
+:root {
+  --bg-1: #0a0f1f;
+  --bg-2: #181f3f;
+  --bg-3: #10182f;
+  --card: rgba(255, 255, 255, 0.94);
+  --text: #0f172a;
+  --muted: #667085;
+  --primary: #111827;
+  --primary-hover: #020617;
+  --line: #d6dae1;
+  --shadow: 0 18px 44px rgba(7, 12, 30, 0.3);
+  --ig-1: #f59e0b;
+  --ig-2: #f97316;
+  --ig-3: #ef4444;
+  --ig-4: #ec4899;
+  --tk-cyan: #22d3ee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--text);
+  min-height: 100vh;
+  background:
+    radial-gradient(70% 60% at 12% 8%, #3555d6 0%, transparent 58%),
+    radial-gradient(60% 60% at 92% 90%, #8b5cf6 0%, transparent 52%),
+    linear-gradient(165deg, var(--bg-1) 0%, var(--bg-2) 55%, var(--bg-3) 100%);
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--card);
+  border-radius: 24px;
+  padding: 26px 18px 20px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(6px);
+}
+
+.logo {
+  width: min(180px, 58%);
+  height: auto;
+  margin: 0 auto 8px;
+  display: block;
+  object-fit: contain;
+}
+
+.brand {
+  margin: 8px 0 4px;
+  text-align: center;
+  font-size: 34px;
+  letter-spacing: 0.4px;
+}
+
+.subtitle {
+  margin: 0 0 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.actions {
+  display: grid;
+  gap: 10px;
+}
+
+.btn {
+  text-decoration: none;
+  border-radius: 12px;
+  min-height: 50px;
+  padding: 12px 14px;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  color: #fff;
+  background: var(--primary);
+  box-shadow: 0 10px 18px rgba(17, 24, 39, 0.25);
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+}
+
+.btn-secondary {
+  color: var(--text);
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  border: 1px solid var(--line);
+}
+
+.btn-secondary:hover {
+  border-color: #bfc7d4;
+  box-shadow: 0 8px 18px rgba(2, 6, 23, 0.08);
+}
+
+.btn-ghost {
+  color: #98a2b3;
+  border: 1px dashed #cbd5e1;
+  background: #f8fafc;
+}
+
+.btn.is-disabled {
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+.actions a[data-link="instagram"] {
+  position: relative;
+  overflow: hidden;
+}
+
+.actions a[data-link="instagram"]::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 5px;
+  background: linear-gradient(180deg, var(--ig-1), var(--ig-2), var(--ig-3), var(--ig-4));
+}
+
+.actions a[data-link="tiktok"] {
+  position: relative;
+  overflow: hidden;
+}
+
+.actions a[data-link="tiktok"]::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 5px;
+  background: linear-gradient(180deg, var(--tk-cyan), #111827, #f43f5e);
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: 30px 24px 24px;
+  }
+}

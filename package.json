@@ -1,0 +1,24 @@
+{
+  "name": "qr_code_z",
+  "version": "1.0.0",
+  "description": "",
+  "main": "generate-qr.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zaynasolution/zaynod_QR.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/zaynasolution/zaynod_QR/issues"
+  },
+  "homepage": "https://github.com/zaynasolution/zaynod_QR#readme",
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
